@@ -15,4 +15,6 @@ At start, each power has a default effect based on its category (fixme: ambigous
 Cards could be picked to increase powers' effect.
 Each card has a category (same as powers) and picking a card would replace the current power effect, based on category, with the effect attached to the card.
 
-Playing a power will usually drop the effect attached to it (the card), and be back to its original default effect.
+[not implemented]Playing a power will usually drop the effect attached to it (the card), and be back to its original default effect.
+
+At the beginning of a new turn, all avalaible powers are refreshed.
