@@ -18,3 +18,21 @@ Each card has a category (same as powers) and picking a card would replace the c
 [not implemented]Playing a power will usually drop the effect attached to it (the card), and be back to its original default effect.
 
 At the beginning of a new turn, all avalaible powers are refreshed.
+
+## Exploration powers (green)
+Based on revealing/hiding cells, they use an "eye symbol" whith white stroke for revealing, black stroke for hidding.
+They use the below properties :
+* radius: define the radius of the revealed/hidden zone
+
+Default power : Reveal 1 cell (radius: 0) for 0 cost.
+
+## Technology powers (blue)
+Based on upgrading others powers, they offers draw capabilities as tech enhancements.
+They use the below properties :
+* enhancement : list of "enhancement object
+   ** enhancment object : ...
+
+## Economic powers
+TBD
+## Military powers
+TBD
